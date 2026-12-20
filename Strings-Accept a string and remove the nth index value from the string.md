@@ -15,8 +15,10 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+def strtotuple(words): print(tuple(words)) word=words[:2]+words[3:] print(tuple(word)) print("Character Removed:",words[2])
 
 ## Output
+<img width="835" height="177" alt="image" src="https://github.com/user-attachments/assets/b32f07be-8f79-47cb-bcdb-c39fa77ffbf9" />
 
 ## Result
+Thus the python program is executed successfully.
