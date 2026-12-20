@@ -21,7 +21,7 @@ items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 for i in items: 
    if not re.search(r"e", i): 
       l1.append(i) 
-print("Words without 'e':", l1)
+print( l1)
 ```
 ## Output
 <img width="654" height="195" alt="image" src="https://github.com/user-attachments/assets/945cacd6-7cf1-4512-a331-bdd67100cf2d" />
